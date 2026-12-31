@@ -1,11 +1,11 @@
 # Blinkit-Sales-Analysis
 End-to-end retail sales analysis using Excel, MySQL, and Power BI to identify sales trends, outlet performance, and business opportunities.
 
-**Project title**
+## Project title
 
 Blinkit Sales Performance & Outlet Optimization Analysis
 
-**Project overview**
+## Project overview
 
 This project analyzes retail sales data to understand product performance, outlet contribution, and location-based sales patterns.
 
@@ -13,15 +13,47 @@ The analysis was completed using Excel for data preparation, MySQL for business 
 
 The goal was to identify meaningful sales patterns and develop recommendations that could support business decisions.
 
-**Tools used**
+## Tools used
 
 - Microsoft Excel
 - MySQL
 - Power BI
 - Power Query
 - DAX
-  
-**Business objectives**
+
+  ## Data Cleaning & Preparation
+
+The raw dataset was cleaned and prepared using Microsoft Excel.
+
+Key activities included:
+
+- Checking missing and duplicate values.
+- Standardizing product categories.
+- Reviewing data types and inconsistent records.
+- Investigating zero Item Visibility values.
+- Creating a cleaned Item Visibility column.
+- Validating records before SQL analysis.
+
+The cleaned dataset was subsequently analyzed
+using MySQL and visualized in Power BI.
+
+## SQL Analysis
+
+MySQL was used to analyze business KPIs
+and investigate product and outlet performance.
+
+SQL concepts applied:
+
+- SELECT and WHERE
+- GROUP BY and ORDER BY
+- SUM, AVG, COUNT and DISTINCT
+- HAVING
+
+The analysis focused on sales contribution,
+product performance, outlet comparison,
+and business KPIs.
+
+## Business objectives
 
 1. Identify the highest-performing product categories.
 
@@ -46,7 +78,7 @@ The goal was to identify meaningful sales patterns and develop recommendations t
 
 Results are based on the analyzed portfolio dataset.
 
-**Key findings**
+## Key findings
 
 1. Tier 3 outlets contributed approximately 39.29% of total sales.
 
@@ -58,7 +90,7 @@ Results are based on the analyzed portfolio dataset.
 
 5. The 2018 outlet-establishment cohort contributed the highest sales.
 
-**Business recommendations**
+## Business recommendations
 
 - Investigate inventory optimization opportunities in Tier 3 locations.
   
@@ -73,7 +105,7 @@ Results are based on the analyzed portfolio dataset.
   
 - Compare performance per outlet before making expansion decisions.
   
-**Project limitations**
+## Project limitations
 
 The dataset does not contain cost, profit, or transaction-date information. Therefore, profitability and actual year-over-year revenue growth cannot be established.
 
