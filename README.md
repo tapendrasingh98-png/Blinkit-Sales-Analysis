@@ -81,3 +81,19 @@ Results are based on the analyzed portfolio dataset.
 The dataset does not contain cost, profit, or transaction-date information. Therefore, profitability and actual year-over-year revenue growth cannot be established.
 
 The recommendations are analytical proposals, not implemented business outcomes.
+
+---
+
+## 📊 Power BI Dashboard
+
+### 1. Executive Summary
+![Executive Summary](Screenshot/Executive%20Summary.jpg)
+
+### 2. Product Analysis
+![Product Analysis](Screenshot/Product%20Analysis.jpg)
+
+### 3. Outlet Analysis
+![Outlet Analysis](Screenshot/Outlet%20Analysis.jpg)
+
+### 4. Business Insights
+![Business Insights](Screenshot/Business%20Insights.jpg)
