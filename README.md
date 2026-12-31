@@ -97,6 +97,15 @@ The recommendations are analytical proposals, not implemented business outcomes.
 
 ---
 
+## 📁 Project Files
+
+- [Excel Dataset](Data/)
+- [MySQL Analysis](sql/)
+- [Power BI Dashboard](Power%20BI/)
+- [Project Presentation](Presentation/)
+
+---
+
 ### About This Project
 
 This project was independently completed as part of my
