@@ -33,19 +33,16 @@ The goal was to identify meaningful sales patterns and develop recommendations t
 
 5. Develop business recommendations based on the findings.
 
-**Key performance indicators**
 
-KPI	Result
+## Key Performance Indicators
 
-- Total Sales	1.20M
-
-- Average Sales	140.99
-
-- Average Rating	3.97
-
-- Unique Products	1,559
-
-- Total Outlets	10
+| KPI | Result |
+|---|---:|
+| Total Sales | 1.20M |
+| Average Sales | 140.99 |
+| Average Rating | 3.97 |
+| Unique Products | 1,559 |
+| Total Outlets | 10 |
 
 Results are based on the analyzed portfolio dataset.
 
@@ -97,3 +94,16 @@ The recommendations are analytical proposals, not implemented business outcomes.
 
 ### 4. Business Insights
 ![Business Insights](Screenshot/Business%20Insights.jpg)
+
+---
+
+### About This Project
+
+This project was independently completed as part of my
+Business Analyst career preparation.
+
+It demonstrates practical experience in data cleaning,
+SQL analysis, dashboard development, and business
+recommendations using a retail sales dataset.
+
+**Created by: Tapendra Singh**
